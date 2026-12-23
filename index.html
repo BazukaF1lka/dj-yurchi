@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dj Yurchi</title>
+<meta name="description" content="Dj Yurchi">
+<meta name="theme-color" content="#6b5b49">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a3a2c'/%3E%3Cpath d='M8 6h6v9h4V6h6v10q0 4-5 4v6h-6v-6q-5 0-5-4z' fill='%23f3e6d6'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/yurchi-photo.webp?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@500&display=swap">
+<style>
+:root{
+  /* Цвета сцены */
+  --bg:#5b4d3d;            /* пока грузится фото */
+  --frost:#6b5b49;         /* тон матового стекла */
+  --wall:#4f4132;          /* стена на втором слайде */
+  --cream:#f6ead9;         /* надпись Dj и блики */
+
+  /* Вырез букв: горизонтальная версия */
+  --cut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 1428 608'%3E%3Cpath fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L59 0A34 34 0 0 1 93 34L93 214A26 26 0 0 0 119 240L119 240A26 26 0 0 0 145 214L145 8A8 8 0 0 1 153 0L204 0A34 34 0 0 1 238 34L238 323.8A36.2 36.2 0 0 1 201.8 360L185.5 360A20 20 0 0 0 165.5 380L165.5 566A34 34 0 0 1 131.5 600L80.5 600A8 8 0 0 1 72.5 592L72.5 380A20 20 0 0 0 52.5 360L36.3 360A36.2 36.2 0 0 1 0 323.8ZM270 8A8 8 0 0 1 278 0L329 0A34 34 0 0 1 363 34L363 484A23 23 0 0 0 386 507L386 507A23 23 0 0 0 409 484L409 34A34 34 0 0 1 443 0L494 0A8 8 0 0 1 502 8L502 484A116 116 0 0 1 386 600L386 600A116 116 0 0 1 270 484ZM534 8A8 8 0 0 1 542 0L668.6 0A97.4 97.4 0 0 1 766 97.4L766 274.6A63.2 63.2 0 0 1 753 313L743 326A6.5 6.5 0 0 0 743 334L753 347A63.2 63.2 0 0 1 766 385.4L766 592A8 8 0 0 1 758 600L707 600A34 34 0 0 1 673 566L673 392.1A23 23 0 0 0 650 369.1L635 369.1A8 8 0 0 0 627 377.1L627 566A34 34 0 0 1 593 600L542 600A8 8 0 0 1 534 592ZM635 88.3A8 8 0 0 0 627 96.3L627 277.4A8 8 0 0 0 635 285.4L650 285.4A23 23 0 0 0 673 262.4L673 111.3A23 23 0 0 0 650 88.3ZM798 116A116 116 0 0 1 914 0L916 0A114 114 0 0 1 1030 114L1030 194A34 34 0 0 1 996 228L945 228A8 8 0 0 1 937 220L937 116A23 23 0 0 0 914 93L914 93A23 23 0 0 0 891 116L891 484A23 23 0 0 0 914 507L914 507A23 23 0 0 0 937 484L937 380A8 8 0 0 1 945 372L996 372A34 34 0 0 1 1030 406L1030 486A114 114 0 0 1 916 600L914 600A116 116 0 0 1 798 484ZM1062 8A8 8 0 0 1 1070 0L1121 0A34 34 0 0 1 1155 34L1155 229A23 23 0 0 0 1178 252L1178 252A23 23 0 0 0 1201 229L1201 34A34 34 0 0 1 1235 0L1286 0A8 8 0 0 1 1294 8L1294 566A34 34 0 0 1 1260 600L1209 600A8 8 0 0 1 1201 592L1201 363.4A23 23 0 0 0 1178 340.4L1178 340.4A23 23 0 0 0 1155 363.4L1155 592A8 8 0 0 1 1147 600L1096 600A34 34 0 0 1 1062 566ZM1326 34A34 34 0 0 1 1360 0L1412 0A8 8 0 0 1 1420 8L1420 566A34 34 0 0 1 1386 600L1334 600A8 8 0 0 1 1326 592Z' fill='%23000'/%3E%3C/svg%3E");
+  --rim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 1428 608'%3E%3Cpath fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L59 0A34 34 0 0 1 93 34L93 214A26 26 0 0 0 119 240L119 240A26 26 0 0 0 145 214L145 8A8 8 0 0 1 153 0L204 0A34 34 0 0 1 238 34L238 323.8A36.2 36.2 0 0 1 201.8 360L185.5 360A20 20 0 0 0 165.5 380L165.5 566A34 34 0 0 1 131.5 600L80.5 600A8 8 0 0 1 72.5 592L72.5 380A20 20 0 0 0 52.5 360L36.3 360A36.2 36.2 0 0 1 0 323.8ZM270 8A8 8 0 0 1 278 0L329 0A34 34 0 0 1 363 34L363 484A23 23 0 0 0 386 507L386 507A23 23 0 0 0 409 484L409 34A34 34 0 0 1 443 0L494 0A8 8 0 0 1 502 8L502 484A116 116 0 0 1 386 600L386 600A116 116 0 0 1 270 484ZM534 8A8 8 0 0 1 542 0L668.6 0A97.4 97.4 0 0 1 766 97.4L766 274.6A63.2 63.2 0 0 1 753 313L743 326A6.5 6.5 0 0 0 743 334L753 347A63.2 63.2 0 0 1 766 385.4L766 592A8 8 0 0 1 758 600L707 600A34 34 0 0 1 673 566L673 392.1A23 23 0 0 0 650 369.1L635 369.1A8 8 0 0 0 627 377.1L627 566A34 34 0 0 1 593 600L542 600A8 8 0 0 1 534 592ZM635 88.3A8 8 0 0 0 627 96.3L627 277.4A8 8 0 0 0 635 285.4L650 285.4A23 23 0 0 0 673 262.4L673 111.3A23 23 0 0 0 650 88.3ZM798 116A116 116 0 0 1 914 0L916 0A114 114 0 0 1 1030 114L1030 194A34 34 0 0 1 996 228L945 228A8 8 0 0 1 937 220L937 116A23 23 0 0 0 914 93L914 93A23 23 0 0 0 891 116L891 484A23 23 0 0 0 914 507L914 507A23 23 0 0 0 937 484L937 380A8 8 0 0 1 945 372L996 372A34 34 0 0 1 1030 406L1030 486A114 114 0 0 1 916 600L914 600A116 116 0 0 1 798 484ZM1062 8A8 8 0 0 1 1070 0L1121 0A34 34 0 0 1 1155 34L1155 229A23 23 0 0 0 1178 252L1178 252A23 23 0 0 0 1201 229L1201 34A34 34 0 0 1 1235 0L1286 0A8 8 0 0 1 1294 8L1294 566A34 34 0 0 1 1260 600L1209 600A8 8 0 0 1 1201 592L1201 363.4A23 23 0 0 0 1178 340.4L1178 340.4A23 23 0 0 0 1155 363.4L1155 592A8 8 0 0 1 1147 600L1096 600A34 34 0 0 1 1062 566ZM1326 34A34 34 0 0 1 1360 0L1412 0A8 8 0 0 1 1420 8L1420 566A34 34 0 0 1 1386 600L1334 600A8 8 0 0 1 1326 592Z' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E");
+  --glow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-64 -64 1548 728'%3E%3Cfilter id='a' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='15'/%3E%3C/filter%3E%3Cfilter id='b' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='4'/%3E%3C/filter%3E%3Cdefs%3E%3Cpath id='p' fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L59 0A34 34 0 0 1 93 34L93 214A26 26 0 0 0 119 240L119 240A26 26 0 0 0 145 214L145 8A8 8 0 0 1 153 0L204 0A34 34 0 0 1 238 34L238 323.8A36.2 36.2 0 0 1 201.8 360L185.5 360A20 20 0 0 0 165.5 380L165.5 566A34 34 0 0 1 131.5 600L80.5 600A8 8 0 0 1 72.5 592L72.5 380A20 20 0 0 0 52.5 360L36.3 360A36.2 36.2 0 0 1 0 323.8ZM270 8A8 8 0 0 1 278 0L329 0A34 34 0 0 1 363 34L363 484A23 23 0 0 0 386 507L386 507A23 23 0 0 0 409 484L409 34A34 34 0 0 1 443 0L494 0A8 8 0 0 1 502 8L502 484A116 116 0 0 1 386 600L386 600A116 116 0 0 1 270 484ZM534 8A8 8 0 0 1 542 0L668.6 0A97.4 97.4 0 0 1 766 97.4L766 274.6A63.2 63.2 0 0 1 753 313L743 326A6.5 6.5 0 0 0 743 334L753 347A63.2 63.2 0 0 1 766 385.4L766 592A8 8 0 0 1 758 600L707 600A34 34 0 0 1 673 566L673 392.1A23 23 0 0 0 650 369.1L635 369.1A8 8 0 0 0 627 377.1L627 566A34 34 0 0 1 593 600L542 600A8 8 0 0 1 534 592ZM635 88.3A8 8 0 0 0 627 96.3L627 277.4A8 8 0 0 0 635 285.4L650 285.4A23 23 0 0 0 673 262.4L673 111.3A23 23 0 0 0 650 88.3ZM798 116A116 116 0 0 1 914 0L916 0A114 114 0 0 1 1030 114L1030 194A34 34 0 0 1 996 228L945 228A8 8 0 0 1 937 220L937 116A23 23 0 0 0 914 93L914 93A23 23 0 0 0 891 116L891 484A23 23 0 0 0 914 507L914 507A23 23 0 0 0 937 484L937 380A8 8 0 0 1 945 372L996 372A34 34 0 0 1 1030 406L1030 486A114 114 0 0 1 916 600L914 600A116 116 0 0 1 798 484ZM1062 8A8 8 0 0 1 1070 0L1121 0A34 34 0 0 1 1155 34L1155 229A23 23 0 0 0 1178 252L1178 252A23 23 0 0 0 1201 229L1201 34A34 34 0 0 1 1235 0L1286 0A8 8 0 0 1 1294 8L1294 566A34 34 0 0 1 1260 600L1209 600A8 8 0 0 1 1201 592L1201 363.4A23 23 0 0 0 1178 340.4L1178 340.4A23 23 0 0 0 1155 363.4L1155 592A8 8 0 0 1 1147 600L1096 600A34 34 0 0 1 1062 566ZM1326 34A34 34 0 0 1 1360 0L1412 0A8 8 0 0 1 1420 8L1420 566A34 34 0 0 1 1386 600L1334 600A8 8 0 0 1 1326 592Z'/%3E%3C/defs%3E%3Cuse href='%23p' fill-opacity='.07'/%3E%3Cg fill='none' stroke='%23000'%3E%3Cuse href='%23p' stroke-width='32' filter='url(%23a)'/%3E%3Cuse href='%23p' stroke-width='9' stroke-opacity='.8' filter='url(%23b)'/%3E%3Cuse href='%23p' stroke-width='4.5'/%3E%3C/g%3E%3C/svg%3E");     /* ореол букв для заставки */
+  --glow-k:1.0840;
+  --reach:calc(var(--L)*.36);           /* половина пути света по буквам */
+  --band:calc(var(--L)*.5);             /* длина светового шлейфа */
+  --ratio:2.3487;
+  --L:min(84vw, 74vh * var(--ratio));   /* ширина надписи */
+  --L:min(84vw, 74svh * var(--ratio));
+  --photo:max(86vw, var(--L) * 1.03);   /* масштаб портрета: меньше = дальше */
+  /* где стоят глаза относительно центра надписи: оба должны попадать внутрь букв */
+  --eyes-x:.034;
+  --eyes-y:.018;
+  --script:calc(var(--L) * .17);
+  --script-x:-7.5%;
+  --script-y:-22%;
+}
+@media (max-aspect-ratio:1/1){
+  :root{
+    /* Вырез букв: YUR / CHI для телефонов */
+    --cut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 782 1040'%3E%3Cpath fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L61 0A34 34 0 0 1 95 34L95 134A26 26 0 0 0 121 160L121 160A26 26 0 0 0 147 134L147 8A8 8 0 0 1 155 0L208 0A34 34 0 0 1 242 34L242 203.3A36.7 36.7 0 0 1 205.3 240L188.5 240A20 20 0 0 0 168.5 260L168.5 366A34 34 0 0 1 134.5 400L81.5 400A8 8 0 0 1 73.5 392L73.5 260A20 20 0 0 0 53.5 240L36.8 240A36.7 36.7 0 0 1 0 203.3ZM272 8A8 8 0 0 1 280 0L333 0A34 34 0 0 1 367 34L367 282A23 23 0 0 0 390 305L390 305A23 23 0 0 0 413 282L413 34A34 34 0 0 1 447 0L500 0A8 8 0 0 1 508 8L508 282A118 118 0 0 1 390 400L390 400A118 118 0 0 1 272 282ZM538 8A8 8 0 0 1 546 0L681 0A93 93 0 0 1 774 93L774 164.6A63.2 63.2 0 0 1 761 203L751 216A6.5 6.5 0 0 0 751 224L761 237A63.2 63.2 0 0 1 774 275.4L774 392A8 8 0 0 1 766 400L713 400A34 34 0 0 1 679 366L679 282.9A23 23 0 0 0 656 259.9L641 259.9A8 8 0 0 0 633 267.9L633 366A34 34 0 0 1 599 400L546 400A8 8 0 0 1 538 392ZM641 90.3A8 8 0 0 0 633 98.3L633 166.4A8 8 0 0 0 641 174.4L656 174.4A23 23 0 0 0 679 151.4L679 113.3A23 23 0 0 0 656 90.3ZM0 582.5A150.5 150.5 0 0 1 150.5 432L187 432A114 114 0 0 1 301 546L301 626A34 34 0 0 1 267 660L199 660A8 8 0 0 1 191 652L191 582.5A40.5 40.5 0 0 0 150.5 542L150.5 542A40.5 40.5 0 0 0 110 582.5L110 881.5A40.5 40.5 0 0 0 150.5 922L150.5 922A40.5 40.5 0 0 0 191 881.5L191 812A8 8 0 0 1 199 804L267 804A34 34 0 0 1 301 838L301 918A114 114 0 0 1 187 1032L150.5 1032A150.5 150.5 0 0 1 0 881.5ZM331 440A8 8 0 0 1 339 432L407 432A34 34 0 0 1 441 466L441 643.5A40.5 40.5 0 0 0 481.5 684L481.5 684A40.5 40.5 0 0 0 522 643.5L522 466A34 34 0 0 1 556 432L624 432A8 8 0 0 1 632 440L632 998A34 34 0 0 1 598 1032L530 1032A8 8 0 0 1 522 1024L522 829A40.5 40.5 0 0 0 481.5 788.5L481.5 788.5A40.5 40.5 0 0 0 441 829L441 1024A8 8 0 0 1 433 1032L365 1032A34 34 0 0 1 331 998ZM662 466A34 34 0 0 1 696 432L766 432A8 8 0 0 1 774 440L774 998A34 34 0 0 1 740 1032L670 1032A8 8 0 0 1 662 1024Z' fill='%23000'/%3E%3C/svg%3E");
+    --rim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 782 1040'%3E%3Cpath fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L61 0A34 34 0 0 1 95 34L95 134A26 26 0 0 0 121 160L121 160A26 26 0 0 0 147 134L147 8A8 8 0 0 1 155 0L208 0A34 34 0 0 1 242 34L242 203.3A36.7 36.7 0 0 1 205.3 240L188.5 240A20 20 0 0 0 168.5 260L168.5 366A34 34 0 0 1 134.5 400L81.5 400A8 8 0 0 1 73.5 392L73.5 260A20 20 0 0 0 53.5 240L36.8 240A36.7 36.7 0 0 1 0 203.3ZM272 8A8 8 0 0 1 280 0L333 0A34 34 0 0 1 367 34L367 282A23 23 0 0 0 390 305L390 305A23 23 0 0 0 413 282L413 34A34 34 0 0 1 447 0L500 0A8 8 0 0 1 508 8L508 282A118 118 0 0 1 390 400L390 400A118 118 0 0 1 272 282ZM538 8A8 8 0 0 1 546 0L681 0A93 93 0 0 1 774 93L774 164.6A63.2 63.2 0 0 1 761 203L751 216A6.5 6.5 0 0 0 751 224L761 237A63.2 63.2 0 0 1 774 275.4L774 392A8 8 0 0 1 766 400L713 400A34 34 0 0 1 679 366L679 282.9A23 23 0 0 0 656 259.9L641 259.9A8 8 0 0 0 633 267.9L633 366A34 34 0 0 1 599 400L546 400A8 8 0 0 1 538 392ZM641 90.3A8 8 0 0 0 633 98.3L633 166.4A8 8 0 0 0 641 174.4L656 174.4A23 23 0 0 0 679 151.4L679 113.3A23 23 0 0 0 656 90.3ZM0 582.5A150.5 150.5 0 0 1 150.5 432L187 432A114 114 0 0 1 301 546L301 626A34 34 0 0 1 267 660L199 660A8 8 0 0 1 191 652L191 582.5A40.5 40.5 0 0 0 150.5 542L150.5 542A40.5 40.5 0 0 0 110 582.5L110 881.5A40.5 40.5 0 0 0 150.5 922L150.5 922A40.5 40.5 0 0 0 191 881.5L191 812A8 8 0 0 1 199 804L267 804A34 34 0 0 1 301 838L301 918A114 114 0 0 1 187 1032L150.5 1032A150.5 150.5 0 0 1 0 881.5ZM331 440A8 8 0 0 1 339 432L407 432A34 34 0 0 1 441 466L441 643.5A40.5 40.5 0 0 0 481.5 684L481.5 684A40.5 40.5 0 0 0 522 643.5L522 466A34 34 0 0 1 556 432L624 432A8 8 0 0 1 632 440L632 998A34 34 0 0 1 598 1032L530 1032A8 8 0 0 1 522 1024L522 829A40.5 40.5 0 0 0 481.5 788.5L481.5 788.5A40.5 40.5 0 0 0 441 829L441 1024A8 8 0 0 1 433 1032L365 1032A34 34 0 0 1 331 998ZM662 466A34 34 0 0 1 696 432L766 432A8 8 0 0 1 774 440L774 998A34 34 0 0 1 740 1032L670 1032A8 8 0 0 1 662 1024Z' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E");
+    --glow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-64 -64 902 1160'%3E%3Cfilter id='a' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='15'/%3E%3C/filter%3E%3Cfilter id='b' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='4'/%3E%3C/filter%3E%3Cdefs%3E%3Cpath id='p' fill-rule='evenodd' d='M0 8A8 8 0 0 1 8 0L61 0A34 34 0 0 1 95 34L95 134A26 26 0 0 0 121 160L121 160A26 26 0 0 0 147 134L147 8A8 8 0 0 1 155 0L208 0A34 34 0 0 1 242 34L242 203.3A36.7 36.7 0 0 1 205.3 240L188.5 240A20 20 0 0 0 168.5 260L168.5 366A34 34 0 0 1 134.5 400L81.5 400A8 8 0 0 1 73.5 392L73.5 260A20 20 0 0 0 53.5 240L36.8 240A36.7 36.7 0 0 1 0 203.3ZM272 8A8 8 0 0 1 280 0L333 0A34 34 0 0 1 367 34L367 282A23 23 0 0 0 390 305L390 305A23 23 0 0 0 413 282L413 34A34 34 0 0 1 447 0L500 0A8 8 0 0 1 508 8L508 282A118 118 0 0 1 390 400L390 400A118 118 0 0 1 272 282ZM538 8A8 8 0 0 1 546 0L681 0A93 93 0 0 1 774 93L774 164.6A63.2 63.2 0 0 1 761 203L751 216A6.5 6.5 0 0 0 751 224L761 237A63.2 63.2 0 0 1 774 275.4L774 392A8 8 0 0 1 766 400L713 400A34 34 0 0 1 679 366L679 282.9A23 23 0 0 0 656 259.9L641 259.9A8 8 0 0 0 633 267.9L633 366A34 34 0 0 1 599 400L546 400A8 8 0 0 1 538 392ZM641 90.3A8 8 0 0 0 633 98.3L633 166.4A8 8 0 0 0 641 174.4L656 174.4A23 23 0 0 0 679 151.4L679 113.3A23 23 0 0 0 656 90.3ZM0 582.5A150.5 150.5 0 0 1 150.5 432L187 432A114 114 0 0 1 301 546L301 626A34 34 0 0 1 267 660L199 660A8 8 0 0 1 191 652L191 582.5A40.5 40.5 0 0 0 150.5 542L150.5 542A40.5 40.5 0 0 0 110 582.5L110 881.5A40.5 40.5 0 0 0 150.5 922L150.5 922A40.5 40.5 0 0 0 191 881.5L191 812A8 8 0 0 1 199 804L267 804A34 34 0 0 1 301 838L301 918A114 114 0 0 1 187 1032L150.5 1032A150.5 150.5 0 0 1 0 881.5ZM331 440A8 8 0 0 1 339 432L407 432A34 34 0 0 1 441 466L441 643.5A40.5 40.5 0 0 0 481.5 684L481.5 684A40.5 40.5 0 0 0 522 643.5L522 466A34 34 0 0 1 556 432L624 432A8 8 0 0 1 632 440L632 998A34 34 0 0 1 598 1032L530 1032A8 8 0 0 1 522 1024L522 829A40.5 40.5 0 0 0 481.5 788.5L481.5 788.5A40.5 40.5 0 0 0 441 829L441 1024A8 8 0 0 1 433 1032L365 1032A34 34 0 0 1 331 998ZM662 466A34 34 0 0 1 696 432L766 432A8 8 0 0 1 774 440L774 998A34 34 0 0 1 740 1032L670 1032A8 8 0 0 1 662 1024Z'/%3E%3C/defs%3E%3Cuse href='%23p' fill-opacity='.07'/%3E%3Cg fill='none' stroke='%23000'%3E%3Cuse href='%23p' stroke-width='32' filter='url(%23a)'/%3E%3Cuse href='%23p' stroke-width='9' stroke-opacity='.8' filter='url(%23b)'/%3E%3Cuse href='%23p' stroke-width='4.5'/%3E%3C/g%3E%3C/svg%3E");
+    --glow-k:1.1535;
+    --reach:calc(var(--L)*.8);
+    --band:calc(var(--L)*.95);
+    --ratio:0.7519;
+    --L:min(88vw, 70vh * var(--ratio));
+    --L:min(88vw, 70svh * var(--ratio));
+    --photo:max(80vw, 78vh, var(--L) * 2.05);
+    --eyes-x:-.103;
+    --eyes-y:-.018;
+    --script:calc(var(--L) * .33);
+    --script-x:-11%;
+    --script-y:-18.5%;
+  }
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--wall)}
+html{scrollbar-color:#a08c72 var(--wall)}
+.hero{position:relative;height:100vh;height:100svh;min-height:320px;overflow:hidden;background:var(--bg);isolation:isolate}
+.layer{position:absolute;inset:0}
+
+/* 1. Резкое фото */
+.man{position:absolute;left:calc(50% + var(--L)*var(--eyes-x));top:calc(50% + var(--L)*var(--eyes-y));width:calc(var(--photo)*4/3);max-width:none;height:auto;
+  transform:translate(-51.04%,-49.1%);user-select:none;-webkit-user-drag:none}
+.sharp{transform:translate3d(var(--px,0px),var(--py,0px),0);will-change:transform}
+.sharp .man{filter:contrast(1.08) brightness(.88)}
+
+/* 2. Матовое стекло с вырезанными буквами. Тень стекла падает в вырез */
+.shade{inset:-40px;filter:drop-shadow(0 calc(var(--L)*.004) calc(var(--L)*.007) rgb(18 10 4/.7))}
+.glass{overflow:hidden;background:var(--frost);
+  -webkit-mask:var(--cut) center/var(--L) auto no-repeat,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:var(--cut) center/var(--L) auto no-repeat exclude,linear-gradient(#000 0 0)}
+.glass .man{filter:blur(calc(var(--L)*.027)) saturate(1.12) brightness(.88)}
+.glass::before{content:"";position:absolute;inset:0;z-index:1;
+  background:radial-gradient(120% 90% at 50% 30%,rgb(255 226 190/.12),transparent 60%),
+             linear-gradient(rgb(150 122 94/.16),rgb(84 62 46/.2))}
+.glass::after{content:"";position:absolute;inset:0;z-index:2;opacity:.27;mix-blend-mode:overlay;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.62' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.5 .3 .3 0 -.55 .3 1.5 .3 0 -.55 .3 .3 1.5 0 -.55 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/320px}
+
+/* 3. Кант стекла: ровный блик и свет, идущий за курсором */
+.rim{-webkit-mask:var(--rim) center/var(--L) auto no-repeat;mask:var(--rim) center/var(--L) auto no-repeat;
+  background:linear-gradient(115deg,rgb(255 238 214/.62),rgb(255 238 214/.16) 32%,rgb(255 238 214/.46) 55%,rgb(255 238 214/.12) 78%,rgb(255 238 214/.5))}
+.rim i{position:absolute;left:0;top:0;width:calc(var(--L)*.6);aspect-ratio:1;margin:calc(var(--L)*-.3);
+  background:radial-gradient(closest-side,#fff4e6,rgb(255 226 200/.55) 35%,transparent);
+  transform:translate3d(var(--mx,30vw),var(--my,30vh),0);will-change:transform}
+/* свет заставки: видно только пока идёт анимация pour */
+.glow{opacity:0;-webkit-mask:var(--glow) center/calc(var(--L)*var(--glow-k)) auto no-repeat;mask:var(--glow) center/calc(var(--L)*var(--glow-k)) auto no-repeat}
+.glow i{position:absolute;left:50%;top:50%;width:calc(var(--L)*2.2);height:var(--band);margin:calc(var(--band)*-.5) 0 0 calc(var(--L)*-1.1);
+  background:linear-gradient(rgb(255 238 211/0),rgb(255 238 211/.4) 45%,#ffeed3 82%,rgb(255 238 211/0))}
+
+/* 4. Название */
+h1{position:absolute;left:50%;top:50%;width:var(--L);aspect-ratio:var(--ratio);transform:translate(-50%,-50%);font-weight:400}
+.dj{position:absolute;left:var(--script-x);top:var(--script-y);
+  font:400 var(--script)/1.2 "Pinyon Script","Snell Roundhand","Segoe Script",cursive;color:var(--cream);
+  padding:0 .3em;text-shadow:0 .02em .09em rgb(24 14 6/.75)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* 5. Второй слайд: фото слева, справа о диджее, услуги, запись и соцсети */
+.services{--h:min(96svh,52vw);position:relative;height:100vh;height:100svh;min-height:320px;overflow:hidden auto;background:var(--wall);color:var(--cream);isolation:isolate}
+.services img{position:absolute;left:0;bottom:0;z-index:-1;height:calc(var(--h)*2040/1440);width:auto;max-width:none;user-select:none}
+.offer{position:absolute;left:calc(var(--h)*1.115 + 3vw);right:3vw;top:50%;transform:translateY(-50%)}
+.offer button{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.menu p{max-width:27em;font:500 clamp(15px,min(1.65vw,3.1vh),30px)/1.42 "Sofia Sans","Segoe UI",sans-serif;text-wrap:pretty}
+.menu ul{list-style:none;padding:0;margin:min(4.6vh,48px) 0 0;
+  font:800 min(7.4vw,15.5vh)/.98 "Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:-.005em}
+/* список услуг и прайс лежат друг на друге, поэтому кнопка записи не прыгает */
+.views,.prices{display:grid}
+.view,.price{grid-area:1/1;min-width:0;transition:opacity .28s,transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.menu{align-self:center}
+.offer:not([data-open]) .detail,.offer[data-open] .menu,.price:not(.on){opacity:0;visibility:hidden;transform:translateX(.9rem);transition:opacity .14s,transform .14s,visibility 0s .14s}
+.offer[data-open] .menu{transform:translateX(-.9rem)}
+.offer li button{display:flex;align-items:center;gap:.16em;transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.offer li svg{width:.42em;height:.42em;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;opacity:.55;transition:opacity .3s,transform .5s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){
+  .menu ul:hover button{opacity:.38}
+  .menu ul li button:hover{opacity:1;transform:translateX(.1em)}
+  .offer li button:hover svg{opacity:1;transform:translate(.06em,-.06em)}
+}
+.offer button:focus-visible{outline:3px solid var(--cream);outline-offset:.08em;border-radius:.1em}
+.tabs{display:flex;align-items:center;gap:.85em;font:800 clamp(20px,min(2.2vw,4.2vh),38px)/1 "Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;text-transform:uppercase}
+.tabs button{padding:.35em 0;opacity:.62;transition:opacity .25s}
+.tabs button:hover{opacity:1}
+.tabs button[aria-pressed=true]{opacity:1;background:linear-gradient(var(--cream) 0 0) 0 100%/100% .09em no-repeat}
+.tabs .back{opacity:1;padding:.35em .3em .35em 0}
+.tabs svg{display:block;width:.95em;height:.95em;fill:none;stroke:currentColor;stroke-width:2.8}
+.price{font:500 clamp(15px,min(1.5vw,2.8vh),27px)/1.4 "Sofia Sans","Segoe UI",sans-serif}
+.price h3{margin:min(2.4vh,26px) 0 min(1.2vh,12px);font:800 min(6.5vw,14.5vh)/.98 "Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;letter-spacing:-.005em;white-space:nowrap}
+.price dl{margin:min(2.4vh,26px) 0 0}
+.price dl div{display:flex;justify-content:space-between;gap:1.2em;padding:.42em 0;border-top:1px solid rgb(246 234 217/.26)}
+.price dt{color:rgb(246 234 217/.78)}
+.price dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.book{display:inline-block;margin-top:min(4.4vh,46px);padding:.62em 1.25em .66em;border-radius:.2em .95em .2em .95em;background:var(--cream);color:#33271b;
+  font:800 clamp(22px,min(2.7vw,5.2vh),46px)/1 "Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;letter-spacing:.01em;text-decoration:none;cursor:pointer;
+  transition:border-radius .35s cubic-bezier(.2,.8,.2,1),background .25s}
+.book:hover{border-radius:.95em .2em .95em .2em;background:#fff8ec}
+.book:active{background:#e6d6c0}
+.book:focus-visible{outline:3px solid var(--cream);outline-offset:4px}
+.socials{list-style:none;display:flex;justify-content:space-between;gap:1em;padding:0;margin:min(4.4vh,46px) 0 0;border-top:1px solid rgb(246 234 217/.26);
+  font:800 clamp(20px,min(2.2vw,4.2vh),38px)/1 "Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;text-transform:uppercase}
+.socials a{display:block;padding:.75em 0 .5em;color:var(--cream);text-decoration:none;cursor:pointer;
+  background:linear-gradient(var(--cream) 0 0) 0 calc(100% - .3em)/0 .09em no-repeat;transition:background-size .4s cubic-bezier(.2,.8,.2,1),opacity .25s}
+.socials a:focus-visible{outline:3px solid var(--cream);outline-offset:2px;border-radius:.1em}
+@media (hover:hover){
+  .socials:hover a{opacity:.55}
+  .socials a:hover{opacity:1;background-size:100% .09em}
+}
+/* низкий экран (телефон набок): соцсети встают рядом с кнопкой */
+@media (max-height:480px) and (min-aspect-ratio:1/1){
+  .offer{display:grid;grid-template-columns:auto 1fr;align-items:end;column-gap:1.6rem}
+  .views{grid-column:1/-1}
+  .socials{border:0;margin:0;font-size:19px;gap:.6em}
+  .socials a{padding:.7em 0}
+}
+@media (max-aspect-ratio:1/1){
+  .services{--h:min(100vw,43svh)}
+  /* на телефоне соцсети прижаты к низу экрана, поверх тёмного худи */
+  .offer{left:6vw;right:6vw;top:5svh;bottom:max(1.2svh,env(safe-area-inset-bottom));transform:none;display:flex;flex-direction:column}
+  .book{align-self:flex-start}
+  .socials{margin-top:auto;border:0;font-size:clamp(21px,min(6.6vw,3.6svh),44px)}
+  .services::after{content:"";position:absolute;inset:auto 0 0;height:20svh;z-index:-1;background:linear-gradient(transparent,rgb(26 18 12/.82))}
+  .offer .menu p,.price{font-size:clamp(14px,min(4.2vw,2.1svh),26px)}
+  .menu{align-self:start}
+  .tabs{font-size:clamp(19px,min(6vw,3svh),38px)}
+  .price h3{margin:1.2svh 0 .5svh;font-size:min(16vw,7.4svh)}
+  .price dl{margin-top:1.1svh}
+  .price dl div{padding:.3em 0}
+  .book{margin-top:2.2svh}
+  .menu ul{margin:2.2svh 0 0;font-size:min(17vw,7.8svh)}
+  .book{font-size:clamp(22px,min(6.6vw,3.4svh),44px)}
+}
+
+/* 6. Стекание: включается скриптом melt.js, без него слайды просто идут друг за другом */
+#film{display:none}
+.melt,.melt body{overflow:hidden;overscroll-behavior:none}
+.melt .stage{position:fixed;inset:0;overflow:hidden}
+.melt .slide{position:absolute;inset:0;height:100%;min-height:0}
+.melt #film{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;visibility:hidden}
+
+/* Появление: чистый портрет, затем стекло «запотевает» и остаются только буквы */
+@media (prefers-reduced-motion:no-preference){
+  /* мягкие края кадра, пока стекло ещё прозрачное */
+  .zoom::after{content:"";position:absolute;inset:-4%;
+    -webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
+    -webkit-mask:linear-gradient(90deg,#000 5%,transparent 13%,transparent 85%,#000 93%);
+    mask:linear-gradient(90deg,#000 5%,transparent 13%,transparent 85%,#000 93%);
+    animation:gone 0s 2.4s both}
+  .shade{animation:in 1.7s .45s cubic-bezier(.5,0,.2,1) both}
+  .rim{animation:in 1.2s 1.5s ease-out both}
+  .dj{animation:write 1.1s 1.75s cubic-bezier(.6,0,.2,1) both,flare 1.9s 2.3s ease-in-out}
+  /* от надписи Dj свет стекает по буквам вниз и гаснет */
+  .glow{animation:shown 2.3s 2.6s}
+  .glow i{animation:pour 2.3s 2.6s cubic-bezier(.3,.2,.6,.8) both}
+  .zoom{animation:settle 2.6s cubic-bezier(.2,.7,.1,1) both}
+}
+@keyframes gone{to{visibility:hidden}}
+@keyframes in{from{opacity:0}}
+@keyframes settle{from{transform:scale(1.07)}}
+@keyframes write{from{clip-path:inset(-50% 100% -50% -30%)}to{clip-path:inset(-50% -30% -50% -30%)}}
+@keyframes flare{35%{color:#fffaf0;text-shadow:0 0 .06em rgb(255 238 211/.95),0 0 .22em rgb(255 226 184/.85),0 0 .5em rgb(255 214 160/.6)}}
+@keyframes shown{from,to{opacity:1}}
+@keyframes pour{
+  from{transform:rotate(-16deg) translateY(calc(var(--reach)*-1 - var(--band)*.5))}
+  to{transform:rotate(-16deg) translateY(calc(var(--reach) + var(--band)*.5))}
+}
+</style>
+</head>
+<body>
+<main class="stage">
+<section class="slide hero">
+  <div class="layer zoom"><div class="layer sharp"><img class="man" src="assets/yurchi-photo.webp?v=3" width="1920" height="2080" alt="Dj Yurchi в чёрных очках и коричневом худи" draggable="false"></div></div>
+  <div class="layer shade" aria-hidden="true"><div class="layer glass"><img class="man" src="assets/yurchi-photo.webp?v=3" width="1920" height="2080" alt="" draggable="false"></div></div>
+  <div class="layer rim" aria-hidden="true"><i></i></div>
+  <div class="layer glow" aria-hidden="true"><i></i></div>
+  <h1><span class="dj">Dj</span><span class="sr"> Yurchi</span></h1>
+</section>
+<section class="slide services">
+  <img src="assets/yurchi-controller.webp" width="2340" height="2040" alt="Dj Yurchi держит на плече диджейский контроллер Pioneer" draggable="false">
+  <div class="offer">
+    <div class="views">
+      <div class="view menu">
+        <p>Играет 3 года, имеет большой опыт и работает в любых условиях: на любой площадке и под любую публику.</p>
+        <h2 class="sr">Услуги</h2>
+        <ul>
+          <li><button type="button" data-open="set">Сет <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></button></li>
+          <li><button type="button" data-open="corp">Корпоратив <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></button></li>
+          <li><button type="button" data-open="wed">Свадьбы <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M7 4h13v13"/></svg></button></li>
+        </ul>
+      </div>
+      <!-- ПРАЙС: здесь можно вписать цены и условия -->
+      <div class="view detail">
+        <div class="tabs">
+          <button type="button" class="back" aria-label="Назад к услугам"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 4l-8 8 8 8"/></svg></button>
+          <button type="button" data-open="set">Сет</button>
+          <button type="button" data-open="corp">Корпоратив</button>
+          <button type="button" data-open="wed">Свадьбы</button>
+        </div>
+        <div class="prices">
+          <article class="price" data-price="set">
+            <h3><span class="sr">Сет: </span>Цена по запросу</h3>
+            <p>Клуб, бар, день рождения или частная вечеринка.</p>
+            <dl>
+              <div><dt>Длительность</dt><dd>2 часа</dd></div>
+              <div><dt>Дополнительный час</dt><dd>по запросу</dd></div>
+              <div><dt>Звук и свет</dt><dd>по запросу</dd></div>
+              <div><dt>Подготовка</dt><dd>созвон и подбор стиля</dd></div>
+            </dl>
+          </article>
+          <article class="price" data-price="corp">
+            <h3><span class="sr">Корпоратив: </span>Цена по запросу</h3>
+            <p>Юбилей компании, тимбилдинг или новогодний вечер.</p>
+            <dl>
+              <div><dt>Длительность</dt><dd>4 часа</dd></div>
+              <div><dt>Дополнительный час</dt><dd>по запросу</dd></div>
+              <div><dt>Звук и свет</dt><dd>входят в цену</dd></div>
+              <div><dt>Подготовка</dt><dd>плейлист под вашу команду</dd></div>
+            </dl>
+          </article>
+          <article class="price" data-price="wed">
+            <h3><span class="sr">Свадьбы: </span>Цена по запросу</h3>
+            <p>От встречи гостей до последнего танца.</p>
+            <dl>
+              <div><dt>Длительность</dt><dd>6 часов</dd></div>
+              <div><dt>Дополнительный час</dt><dd>по запросу</dd></div>
+              <div><dt>Звук и свет</dt><dd>входят в цену</dd></div>
+              <div><dt>Подготовка</dt><dd>встреча с парой, список песен</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </div>
+    <!-- КНОПКА: добавьте адрес, например <a class="book" href="https://t.me/имя"> -->
+    <a class="book">Записаться</a>
+    <!-- ССЫЛКИ: добавьте адрес в каждую строку, например <a href="https://t.me/имя"> -->
+    <h2 class="sr">Соцсети</h2>
+    <ul class="socials">
+      <li><a>TikTok</a></li>
+      <li><a>Instagram</a></li>
+      <li><a>Telegram</a></li>
+    </ul>
+  </div>
+</section>
+<canvas id="film" aria-hidden="true"></canvas>
+</main>
+<script>
+// Прайс: нажатие на услугу открывает её условия, стрелка или Esc возвращает к списку
+(() => {
+  const offer = document.querySelector('.offer'), all = q => [...offer.querySelectorAll(q)];
+  const show = key => {
+    const was = offer.dataset.open || '';
+    offer.toggleAttribute('data-open', !!key);
+    if (key) {
+      offer.dataset.open = key;
+      all('.price').forEach(p => p.classList.toggle('on', p.dataset.price === key));
+    }
+    all('.tabs [data-open]').forEach(b => b.setAttribute('aria-pressed', b.dataset.open === key));
+    if (!was === !key) return;
+    const next = offer.querySelector(key ? `.tabs [data-open=${key}]` : `.menu [data-open=${was}]`);
+    requestAnimationFrame(() => next.focus({ preventScroll: true }));
+  };
+  offer.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (b) show(b.dataset.open || '');
+  });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && offer.dataset.open) show(''); });
+})();
+</script>
+<script src="assets/film.js?v=4"></script>
+<script src="assets/melt.js?v=10"></script>
+<script>
+// Фото чуть смещается за стеклом, а блик на канте следует за курсором
+(() => {
+  if (!matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) return;
+  const hero = document.querySelector('.hero');
+  const set = (k, v) => hero.style.setProperty(k, v.toFixed(2) + 'px');
+  let tx = innerWidth * .3, ty = innerHeight * .3, x = tx, y = ty, raf = 0;
+  const tick = () => {
+    x += (tx - x) * .09; y += (ty - y) * .09;
+    set('--mx', x); set('--my', y);
+    set('--px', (x / innerWidth - .5) * -innerWidth * .018);
+    set('--py', (y / innerHeight - .5) * -innerHeight * .018);
+    raf = Math.abs(tx - x) + Math.abs(ty - y) > .3 ? requestAnimationFrame(tick) : 0;
+  };
+  addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; raf ||= requestAnimationFrame(tick); }, { passive: true });
+})();
+</script>
+</body>
+</html>
